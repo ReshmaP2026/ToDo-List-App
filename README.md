@@ -31,4 +31,5 @@ It allows users to manage their daily tasks easily.
 - script.js - Website functionality.
 
 ## Author
-Internship Task 2
+Reshma P
+
