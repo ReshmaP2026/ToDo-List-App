@@ -30,6 +30,6 @@ It allows users to manage their daily tasks easily.
 - style.css - Website styling.
 - script.js - Website functionality.
 
-## Author
+## Developed By
 Reshma P
 
